@@ -1,0 +1,26 @@
+name: "Ideia"
+description: "Capture uma oportunidade sem obrigá-la a nascer como projeto."
+title: "[IDEA] "
+labels: ["type:idea"]
+body:
+  - type: textarea
+    id: observation
+    attributes: {label: Observação ou oportunidade}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: Ideia proposta}
+    validations: {required: true}
+  - type: textarea
+    id: value
+    attributes: {label: Valor potencial e beneficiários}
+  - type: dropdown
+    id: maturity
+    attributes: {label: Maturidade, options: ["Rascunho", "Vale investigar", "Pronta para experimento", "Pronta para planejamento"]}
+    validations: {required: true}
+  - type: textarea
+    id: next-test
+    attributes: {label: Menor próximo teste possível}
+  - type: textarea
+    id: references
+    attributes: {label: Referências e ideias relacionadas}

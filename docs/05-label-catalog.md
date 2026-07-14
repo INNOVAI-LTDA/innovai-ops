@@ -1,0 +1,18 @@
+# Catálogo de labels
+
+- `type:task` — Tarefa executável (`#1D76DB`)
+- `type:meeting` — Reunião e encaminhamentos (`#5319E7`)
+- `type:decision` — Decisão registrada (`#8250DF`)
+- `type:idea` — Ideia em avaliação (`#D4C5F9`)
+- `type:bug` — Falha ou incidente (`#D73A4A`)
+- `type:feature` — Feature ou melhoria (`#0E8A16`)
+- `type:experiment` — Experimento (`#FBCA04`)
+- `type:study` — Estudo ou entrega acadêmica (`#C2E0C6`)
+- `type:epic` — Iniciativa ampla (`#0052CC`)
+- `scope:client` — Trabalho de cliente (`#BFDADC`)
+- `scope:internal` — Trabalho interno (`#D4C5F9`)
+- `scope:research` — Pesquisa (`#F9D0C4`)
+- `scope:education` — Educação (`#C5DEF5`)
+- `state:blocked` — Bloqueado (`#B60205`)
+- `state:waiting` — Aguardando terceiro (`#FEF2C0`)
+- `state:needs-review` — Precisa de revisão (`#FBCA04`)

@@ -1,0 +1,28 @@
+version: 1
+fields:
+  - name: Status
+    type: single_select
+    options: [Inbox, Triagem, Planejado, Em andamento, Aguardando, Em revisão, Concluído, Cancelado]
+  - name: Área
+    type: single_select
+    options: [Clientes, Clínica, Faculdade, Pesquisa, Interno, Pessoal]
+  - name: Cliente/Unidade
+    type: text
+  - name: Tipo de trabalho
+    type: single_select
+    options: [Operacional, Projeto, Estudo, Pesquisa, Desenvolvimento]
+  - name: Prioridade
+    type: single_select
+    options: [P0 - Crítica, P1 - Alta, P2 - Normal, P3 - Baixa]
+  - name: Tamanho
+    type: single_select
+    options: [XS, S, M, L, XL]
+  - name: Data-alvo
+    type: date
+  - name: Responsável
+    type: assignees
+  - name: Ciclo
+    type: iteration
+  - name: Bloqueio
+    type: single_select
+    options: [Livre, Bloqueado, Aguardando terceiro]

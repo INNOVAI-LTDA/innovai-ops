@@ -1,0 +1,32 @@
+name: "Bug ou incidente"
+description: "Registre falhas de software, processo ou operação com evidências."
+title: "[BUG] "
+labels: ["type:bug"]
+body:
+  - type: dropdown
+    id: environment
+    attributes: {label: Ambiente, options: ["Produção", "Homologação", "Desenvolvimento", "Operação não técnica", "Não se aplica"]}
+    validations: {required: true}
+  - type: textarea
+    id: symptom
+    attributes: {label: Sintoma observado}
+    validations: {required: true}
+  - type: textarea
+    id: reproduction
+    attributes: {label: Passos para reproduzir, placeholder: "1. ...
+2. ...
+3. ..."}
+  - type: textarea
+    id: expected
+    attributes: {label: Comportamento esperado}
+    validations: {required: true}
+  - type: dropdown
+    id: severity
+    attributes: {label: Severidade, options: ["S0 - risco crítico", "S1 - operação bloqueada", "S2 - degradação relevante", "S3 - impacto limitado"]}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Logs, imagens e evidências}
+  - type: textarea
+    id: workaround
+    attributes: {label: Contorno atual}

@@ -1,0 +1,26 @@
+version: 1
+views:
+  - name: Inbox e triagem
+    layout: table
+    filter: "status:Inbox,Triagem"
+  - name: Kanban operacional
+    layout: board
+    group_by: Status
+    filter: "-status:Concluído,Cancelado"
+  - name: Esta semana
+    layout: table
+    sort: "Data-alvo asc"
+  - name: Clientes
+    layout: board
+    group_by: Cliente/Unidade
+    filter: "area:Clientes"
+  - name: Faculdade
+    layout: table
+    filter: "area:Faculdade"
+  - name: Pesquisa
+    layout: board
+    group_by: Status
+    filter: "area:Pesquisa"
+  - name: Aguardando e bloqueados
+    layout: table
+    filter: "status:Aguardando"

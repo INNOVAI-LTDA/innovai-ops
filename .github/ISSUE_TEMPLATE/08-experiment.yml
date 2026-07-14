@@ -1,0 +1,31 @@
+name: "Experimento"
+description: "Defina hipótese, variáveis, métricas e critério de encerramento."
+title: "[EXPERIMENT] "
+labels: ["type:experiment", "scope:research"]
+body:
+  - type: textarea
+    id: hypothesis
+    attributes: {label: Hipótese, placeholder: "Se..., então..., porque..."}
+    validations: {required: true}
+  - type: textarea
+    id: objective
+    attributes: {label: Objetivo do experimento}
+    validations: {required: true}
+  - type: textarea
+    id: method
+    attributes: {label: Método e desenho experimental}
+    validations: {required: true}
+  - type: textarea
+    id: variables
+    attributes: {label: Variáveis, controles e graus de liberdade}
+  - type: textarea
+    id: metrics
+    attributes: {label: Métricas e instrumentação}
+    validations: {required: true}
+  - type: textarea
+    id: success-criteria
+    attributes: {label: Critério de sucesso, falha e interrupção}
+    validations: {required: true}
+  - type: textarea
+    id: artifacts
+    attributes: {label: Dados, código, artigos e artefatos relacionados}

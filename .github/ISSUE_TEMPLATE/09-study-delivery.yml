@@ -1,0 +1,30 @@
+name: "Estudo ou entrega acadêmica"
+description: "Organize aulas, leituras, exercícios, seminários e trabalhos."
+title: "[STUDY] "
+labels: ["type:study", "scope:education"]
+body:
+  - type: input
+    id: course
+    attributes: {label: Curso, disciplina ou trilha}
+    validations: {required: true}
+  - type: dropdown
+    id: deliverable-type
+    attributes: {label: Tipo, options: ["Aula", "Leitura", "Exercício", "Trabalho", "Seminário", "Prova", "Vídeo", "Outro"]}
+    validations: {required: true}
+  - type: textarea
+    id: learning-objective
+    attributes: {label: Objetivo de aprendizagem ou entrega}
+    validations: {required: true}
+  - type: input
+    id: deadline
+    attributes: {label: Prazo, placeholder: "AAAA-MM-DD"}
+  - type: textarea
+    id: materials
+    attributes: {label: Materiais e referências}
+  - type: textarea
+    id: completion
+    attributes: {label: Evidência de conclusão, placeholder: "O que demonstrará que esta atividade terminou?"}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Dúvidas e anotações iniciais}

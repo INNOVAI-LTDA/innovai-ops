@@ -1,0 +1,31 @@
+name: "Epic ou iniciativa"
+description: "Defina uma frente maior que será decomposta em entregas menores."
+title: "[EPIC] "
+labels: ["type:epic"]
+body:
+  - type: textarea
+    id: outcome
+    attributes: {label: Resultado estratégico desejado}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: Problema, contexto e motivação}
+    validations: {required: true}
+  - type: textarea
+    id: scope
+    attributes: {label: Escopo e limites}
+    validations: {required: true}
+  - type: textarea
+    id: success-metrics
+    attributes: {label: Métricas e critérios de sucesso}
+    validations: {required: true}
+  - type: textarea
+    id: milestones
+    attributes: {label: Marcos e entregas principais, placeholder: "- [ ] Marco 1
+- [ ] Marco 2"}
+  - type: textarea
+    id: risks
+    attributes: {label: Riscos, dependências e premissas}
+  - type: input
+    id: target-date
+    attributes: {label: Data-alvo, placeholder: "AAAA-MM-DD"}

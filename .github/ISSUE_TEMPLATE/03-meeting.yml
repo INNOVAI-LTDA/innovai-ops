@@ -1,0 +1,29 @@
+name: "Reunião"
+description: "Prepare pauta, registre decisões e transforme encaminhamentos em ações."
+title: "[MEETING] "
+labels: ["type:meeting"]
+body:
+  - type: input
+    id: meeting-date
+    attributes: {label: Data e horário, placeholder: "AAAA-MM-DD HH:MM"}
+    validations: {required: true}
+  - type: input
+    id: participants
+    attributes: {label: Participantes}
+  - type: textarea
+    id: purpose
+    attributes: {label: Objetivo da reunião}
+    validations: {required: true}
+  - type: textarea
+    id: agenda
+    attributes: {label: Pauta, placeholder: "1. ...
+2. ..."}
+  - type: textarea
+    id: notes
+    attributes: {label: Notas e contexto}
+  - type: textarea
+    id: decisions
+    attributes: {label: Decisões tomadas, placeholder: "- Decisão — responsável — data"}
+  - type: textarea
+    id: action-items
+    attributes: {label: Ações posteriores, placeholder: "- [ ] Ação — @responsável — prazo"}

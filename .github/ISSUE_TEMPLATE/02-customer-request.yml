@@ -1,0 +1,34 @@
+name: "Demanda de cliente"
+description: "Registre uma solicitação externa com impacto, urgência e aceite."
+title: "[CLIENT] "
+labels: ["type:task", "scope:client"]
+body:
+  - type: input
+    id: customer
+    attributes: {label: Cliente ou empresa, placeholder: "Nome do cliente"}
+    validations: {required: true}
+  - type: input
+    id: requester
+    attributes: {label: Solicitante e canal, placeholder: "Nome — WhatsApp, email, reunião..."}
+  - type: textarea
+    id: request
+    attributes: {label: Solicitação, description: "Registre a necessidade nas palavras do cliente."}
+    validations: {required: true}
+  - type: textarea
+    id: business-objective
+    attributes: {label: Objetivo de negócio, description: "Qual problema ou resultado está por trás do pedido?"}
+    validations: {required: true}
+  - type: dropdown
+    id: impact
+    attributes: {label: Impacto, options: ["Crítico - operação interrompida", "Alto - perda relevante", "Médio - afeta produtividade", "Baixo - conveniência"]}
+    validations: {required: true}
+  - type: input
+    id: requested-deadline
+    attributes: {label: Prazo solicitado, placeholder: "AAAA-MM-DD ou contexto do prazo"}
+  - type: textarea
+    id: acceptance-criteria
+    attributes: {label: Critérios de aceite, placeholder: "- [ ] ..."}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidências, anexos e referências}

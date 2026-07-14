@@ -1,0 +1,17 @@
+version: 1
+workflows:
+  - trigger: item_added
+    action: set_field
+    field: Status
+    value: Inbox
+  - trigger: item_closed
+    action: set_field
+    field: Status
+    value: Concluído
+  - trigger: item_reopened
+    action: set_field
+    field: Status
+    value: Triagem
+notes:
+  - Configure estes fluxos na interface do GitHub Project.
+  - O preenchimento de campos a partir do corpo da issue exige automação adicional.

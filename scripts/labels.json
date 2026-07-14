@@ -1,0 +1,82 @@
+[
+  {
+    "name": "type:task",
+    "description": "Tarefa executável",
+    "color": "1D76DB"
+  },
+  {
+    "name": "type:meeting",
+    "description": "Reunião e encaminhamentos",
+    "color": "5319E7"
+  },
+  {
+    "name": "type:decision",
+    "description": "Decisão registrada",
+    "color": "8250DF"
+  },
+  {
+    "name": "type:idea",
+    "description": "Ideia em avaliação",
+    "color": "D4C5F9"
+  },
+  {
+    "name": "type:bug",
+    "description": "Falha ou incidente",
+    "color": "D73A4A"
+  },
+  {
+    "name": "type:feature",
+    "description": "Feature ou melhoria",
+    "color": "0E8A16"
+  },
+  {
+    "name": "type:experiment",
+    "description": "Experimento",
+    "color": "FBCA04"
+  },
+  {
+    "name": "type:study",
+    "description": "Estudo ou entrega acadêmica",
+    "color": "C2E0C6"
+  },
+  {
+    "name": "type:epic",
+    "description": "Iniciativa ampla",
+    "color": "0052CC"
+  },
+  {
+    "name": "scope:client",
+    "description": "Trabalho de cliente",
+    "color": "BFDADC"
+  },
+  {
+    "name": "scope:internal",
+    "description": "Trabalho interno",
+    "color": "D4C5F9"
+  },
+  {
+    "name": "scope:research",
+    "description": "Pesquisa",
+    "color": "F9D0C4"
+  },
+  {
+    "name": "scope:education",
+    "description": "Educação",
+    "color": "C5DEF5"
+  },
+  {
+    "name": "state:blocked",
+    "description": "Bloqueado",
+    "color": "B60205"
+  },
+  {
+    "name": "state:waiting",
+    "description": "Aguardando terceiro",
+    "color": "FEF2C0"
+  },
+  {
+    "name": "state:needs-review",
+    "description": "Precisa de revisão",
+    "color": "FBCA04"
+  }
+]

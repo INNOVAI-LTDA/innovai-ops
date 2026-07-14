@@ -1,0 +1,28 @@
+name: "Decisão"
+description: "Registre uma decisão relevante, suas alternativas e consequências."
+title: "[DECISION] "
+labels: ["type:decision"]
+body:
+  - type: textarea
+    id: context
+    attributes: {label: Contexto e problema}
+    validations: {required: true}
+  - type: textarea
+    id: options
+    attributes: {label: Alternativas consideradas, placeholder: "1. Opção A — prós/contras
+2. Opção B — prós/contras"}
+    validations: {required: true}
+  - type: textarea
+    id: decision
+    attributes: {label: Decisão adotada}
+    validations: {required: true}
+  - type: textarea
+    id: rationale
+    attributes: {label: Justificativa e evidências}
+    validations: {required: true}
+  - type: textarea
+    id: consequences
+    attributes: {label: Consequências, riscos e reversibilidade}
+  - type: input
+    id: review-date
+    attributes: {label: Data de revisão, placeholder: "Opcional — AAAA-MM-DD"}
